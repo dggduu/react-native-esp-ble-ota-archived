@@ -7,7 +7,6 @@
 .github/
 .vscode/
 .yarn/
-android/
 ios/
 # VSCode
 .vscode/
@@ -88,3 +87,4 @@ android/generated
 
 # React Native Nitro Modules
 nitrogen/
+yarn.lock
