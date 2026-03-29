@@ -1,5 +1,5 @@
 # raect-native-esp-ble-ota-archived
-使用 `craete-react-native-libary`创建
+使用 `craete-react-native-libary`创建  
 [ESP BLE OTA Android 此为该库在react native 上的封装](https://github.com/EspressifApps/esp-ble-ota-android)
 
 ## *只支持Android*
